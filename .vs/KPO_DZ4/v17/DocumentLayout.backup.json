@@ -1,0 +1,1020 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\apigateway\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|solutionrelative:App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{D9A88675-2BF8-4644-8B38-48ED26CCF35D}|solutionrelative:main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|solutionrelative:vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u04301{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}|solutionrelative:package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}|SharedLibrary\\SharedLibrary.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\sharedlibrary\\rabbitmq\\rabbitmqsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}|SharedLibrary\\SharedLibrary.csproj|solutionrelative:sharedlibrary\\rabbitmq\\rabbitmqsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}|SharedLibrary\\SharedLibrary.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\sharedlibrary\\rabbitmq\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}|SharedLibrary\\SharedLibrary.csproj|solutionrelative:sharedlibrary\\rabbitmq\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\models\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\models\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\models\\dtos\\createaccountrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\models\\dtos\\createaccountrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\paymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\paymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\paymentcommandsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\paymentcommandsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\outboxpublisherworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\outboxpublisherworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\outboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\outboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\abstractions\\ipaymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\abstractions\\ipaymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\abstractions\\ipaymentcommandsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\abstractions\\ipaymentcommandsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\abstractions\\ioutboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\abstractions\\ioutboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\services\\abstractions\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\services\\abstractions\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\models\\outboxevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\models\\outboxevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\models\\inboxevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\models\\inboxevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\models\\dtos\\topupaccountrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\models\\dtos\\topupaccountrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\models\\dtos\\accountresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\models\\dtos\\accountresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\data\\paymentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\data\\paymentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\services\\paymentresultsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\services\\paymentresultsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\services\\outboxpublisherworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\services\\outboxpublisherworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\services\\outboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\services\\outboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\services\\abstractions\\ipaymentresultsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\services\\abstractions\\ipaymentresultsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\services\\abstractions\\ioutboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\services\\abstractions\\ioutboxpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\services\\abstractions\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\services\\abstractions\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\models\\dtos\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\models\\dtos\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\models\\outboxevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\models\\outboxevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\hubs\\orderstatushub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\hubs\\orderstatushub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\data\\ordersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\data\\ordersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\apigateway\\controllers\\paymentsgatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\controllers\\paymentsgatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\apigateway\\controllers\\ordersgatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\controllers\\ordersgatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\apigateway\\controllers\\accountsgatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\controllers\\accountsgatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}|\u042D\u043B\u0435\u043C\u0435\u043D\u0442\u044B \u0440\u0435\u0448\u0435\u043D\u0438\u044F{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}|C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}|\u042D\u043B\u0435\u043C\u0435\u043D\u0442\u044B \u0440\u0435\u0448\u0435\u043D\u0438\u044F{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\paymentsservice\\paymentsservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}|PaymentsService\\PaymentsService.csproj|solutionrelative:paymentsservice\\paymentsservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\ordersservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\ordersservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\apigateway\\apigateway.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{84D65334-8592-4824-83A0-559B72902ADE}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\apigateway.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice\\ordersservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}|OrdersService\\OrdersService.csproj|solutionrelative:ordersservice\\ordersservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2688757B-7430-4096-96AA-0A1438BD7614}|OrdersService.Tests\\OrdersService.Tests.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\ordersservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2688757B-7430-4096-96AA-0A1438BD7614}|OrdersService.Tests\\OrdersService.Tests.csproj|solutionrelative:ordersservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}|SharedLibrary\\SharedLibrary.csproj|c:\\users\\sasha\\\u0432\u0448\u044D\\2 \u043A\u0443\u0440\u0441\\kpo\\kpo_dz4\\sharedlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}|SharedLibrary\\SharedLibrary.csproj|solutionrelative:sharedlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\init.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:init.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 224,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\vite.config.js",
+              "RelativeDocumentMoniker": "vite.config.js",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\vite.config.js",
+              "RelativeToolTip": "vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-26T12:18:39.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\main.jsx",
+              "RelativeDocumentMoniker": "main.jsx",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\main.jsx",
+              "RelativeToolTip": "main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-26T12:18:10.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\App.jsx",
+              "RelativeDocumentMoniker": "App.jsx",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\App.jsx",
+              "RelativeToolTip": "App.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-26T12:17:54.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\package.json",
+              "RelativeDocumentMoniker": "package.json",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\package.json",
+              "RelativeToolTip": "package.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T12:17:37.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\index.html",
+              "RelativeDocumentMoniker": "index.html",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\index.html",
+              "RelativeToolTip": "index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-26T12:17:17.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RabbitMqSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\SharedLibrary\\RabbitMQ\\RabbitMqSubscriber.cs",
+              "RelativeDocumentMoniker": "SharedLibrary\\RabbitMQ\\RabbitMqSubscriber.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\SharedLibrary\\RabbitMQ\\RabbitMqSubscriber.cs",
+              "RelativeToolTip": "SharedLibrary\\RabbitMQ\\RabbitMqSubscriber.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T09:24:40.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RabbitMqPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\SharedLibrary\\RabbitMQ\\RabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "SharedLibrary\\RabbitMQ\\RabbitMqPublisher.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\SharedLibrary\\RabbitMQ\\RabbitMqPublisher.cs",
+              "RelativeToolTip": "SharedLibrary\\RabbitMQ\\RabbitMqPublisher.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T10:02:14.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\PaymentProcessor.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\PaymentProcessor.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\PaymentProcessor.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\PaymentProcessor.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAcwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:02:26.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaymentCommandSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\PaymentCommandSubscriber.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\PaymentCommandSubscriber.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\PaymentCommandSubscriber.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\PaymentCommandSubscriber.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:02:21.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OutboxPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\OutboxPublisher.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\OutboxPublisher.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\OutboxPublisher.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\OutboxPublisher.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:02:13.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IPaymentProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IPaymentProcessor.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\Abstractions\\IPaymentProcessor.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IPaymentProcessor.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\Abstractions\\IPaymentProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:02:03.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IPaymentCommandSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IPaymentCommandSubscriber.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\Abstractions\\IPaymentCommandSubscriber.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IPaymentCommandSubscriber.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\Abstractions\\IPaymentCommandSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:01:58.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IOutboxPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:01:52.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAccountService.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IAccountService.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\Abstractions\\IAccountService.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\Abstractions\\IAccountService.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\Abstractions\\IAccountService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:01:44.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OutboxEvent.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\OutboxEvent.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Models\\OutboxEvent.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\OutboxEvent.cs",
+              "RelativeToolTip": "PaymentsService\\Models\\OutboxEvent.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:01:37.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InboxEvent.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\InboxEvent.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Models\\InboxEvent.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\InboxEvent.cs",
+              "RelativeToolTip": "PaymentsService\\Models\\InboxEvent.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:01:29.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TopupAccountRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Dtos\\TopupAccountRequest.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Models\\Dtos\\TopupAccountRequest.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Dtos\\TopupAccountRequest.cs",
+              "RelativeToolTip": "PaymentsService\\Models\\Dtos\\TopupAccountRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:01:21.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PaymentsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Data\\PaymentsDbContext.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Data\\PaymentsDbContext.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Data\\PaymentsDbContext.cs",
+              "RelativeToolTip": "PaymentsService\\Data\\PaymentsDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:00:54.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OutboxPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\OutboxPublisher.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Services\\OutboxPublisher.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\OutboxPublisher.cs",
+              "RelativeToolTip": "OrdersService\\Services\\OutboxPublisher.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:47:42.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IPaymentResultSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\Abstractions\\IPaymentResultSubscriber.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Services\\Abstractions\\IPaymentResultSubscriber.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\Abstractions\\IPaymentResultSubscriber.cs",
+              "RelativeToolTip": "OrdersService\\Services\\Abstractions\\IPaymentResultSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:47:17.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IOutboxPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "RelativeToolTip": "OrdersService\\Services\\Abstractions\\IOutboxPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:46:52.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrdersService\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwBYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:30:40.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\appsettings.json",
+              "RelativeDocumentMoniker": "PaymentsService\\appsettings.json",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\appsettings.json",
+              "RelativeToolTip": "PaymentsService\\appsettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T08:40:30.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Account.cs",
+              "RelativeToolTip": "PaymentsService\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T18:29:02.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "PaymentsService\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T18:25:22.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PaymentsGatewayController.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Controllers\\PaymentsGatewayController.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Controllers\\PaymentsGatewayController.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Controllers\\PaymentsGatewayController.cs",
+              "RelativeToolTip": "ApiGateway\\Controllers\\PaymentsGatewayController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T18:12:54.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "init.sql",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\init.sql",
+              "RelativeDocumentMoniker": "init.sql",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\init.sql",
+              "RelativeToolTip": "init.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-24T09:48:54.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Dockerfile",
+              "RelativeDocumentMoniker": "ApiGateway\\Dockerfile",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Dockerfile",
+              "RelativeToolTip": "ApiGateway\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-24T09:39:12.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Dockerfile",
+              "RelativeDocumentMoniker": "PaymentsService\\Dockerfile",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Dockerfile",
+              "RelativeToolTip": "PaymentsService\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-24T09:38:53.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Dockerfile",
+              "RelativeDocumentMoniker": "OrdersService\\Dockerfile",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Dockerfile",
+              "RelativeToolTip": "OrdersService\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-24T09:38:35.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateAccountRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Dtos\\CreateAccountRequest.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Models\\Dtos\\CreateAccountRequest.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Dtos\\CreateAccountRequest.cs",
+              "RelativeToolTip": "PaymentsService\\Models\\Dtos\\CreateAccountRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T09:14:34.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AccountResponse.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Dtos\\AccountResponse.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Models\\Dtos\\AccountResponse.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Models\\Dtos\\AccountResponse.cs",
+              "RelativeToolTip": "PaymentsService\\Models\\Dtos\\AccountResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T09:14:31.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\AccountService.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\AccountService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T09:12:39.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\appsettings.json",
+              "RelativeDocumentMoniker": "OrdersService\\appsettings.json",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\appsettings.json",
+              "RelativeToolTip": "OrdersService\\appsettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T08:24:32.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAswGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-12-24T08:11:16.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "PaymentsService",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\PaymentsService.csproj",
+              "RelativeDocumentMoniker": "PaymentsService\\PaymentsService.csproj",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\PaymentsService.csproj",
+              "RelativeToolTip": "PaymentsService\\PaymentsService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-24T08:09:06.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ApiGateway",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\ApiGateway.csproj",
+              "RelativeDocumentMoniker": "ApiGateway\\ApiGateway.csproj",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\ApiGateway.csproj",
+              "RelativeToolTip": "ApiGateway\\ApiGateway.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-24T08:07:24.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "OrdersService",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\OrdersService.csproj",
+              "RelativeDocumentMoniker": "OrdersService\\OrdersService.csproj",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\OrdersService.csproj",
+              "RelativeToolTip": "OrdersService\\OrdersService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-24T08:05:38.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AccountsGatewayController.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Controllers\\AccountsGatewayController.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Controllers\\AccountsGatewayController.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Controllers\\AccountsGatewayController.cs",
+              "RelativeToolTip": "ApiGateway\\Controllers\\AccountsGatewayController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:55:12.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "OrdersGatewayController.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Controllers\\OrdersGatewayController.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Controllers\\OrdersGatewayController.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Controllers\\OrdersGatewayController.cs",
+              "RelativeToolTip": "ApiGateway\\Controllers\\OrdersGatewayController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:54:52.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\Program.cs",
+              "RelativeToolTip": "ApiGateway\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:54:19.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\ApiGateway\\appsettings.json",
+              "RelativeToolTip": "ApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-22T20:54:04.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PaymentResultSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\PaymentResultSubscriber.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Services\\PaymentResultSubscriber.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\PaymentResultSubscriber.cs",
+              "RelativeToolTip": "OrdersService\\Services\\PaymentResultSubscriber.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA/wCkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:52:16.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "OrderStatusHub.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Hubs\\OrderStatusHub.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Hubs\\OrderStatusHub.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Hubs\\OrderStatusHub.cs",
+              "RelativeToolTip": "OrdersService\\Hubs\\OrderStatusHub.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:52:30.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OutboxPublisherWorker.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\OutboxPublisherWorker.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Services\\OutboxPublisherWorker.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Services\\OutboxPublisherWorker.cs",
+              "RelativeToolTip": "PaymentsService\\Services\\OutboxPublisherWorker.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAcwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:49:54.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "OutboxPublisherWorker.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\OutboxPublisherWorker.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Services\\OutboxPublisherWorker.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\OutboxPublisherWorker.cs",
+              "RelativeToolTip": "OrdersService\\Services\\OutboxPublisherWorker.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:49:31.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Program.cs",
+              "RelativeDocumentMoniker": "PaymentsService\\Program.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\PaymentsService\\Program.cs",
+              "RelativeToolTip": "PaymentsService\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T20:44:37.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Program.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Program.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Program.cs",
+              "RelativeToolTip": "OrdersService\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:58:20.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\OrderService.cs",
+              "RelativeToolTip": "OrdersService\\Services\\OrderService.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAswHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:57:11.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\Abstractions\\IOrderService.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Services\\Abstractions\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Services\\Abstractions\\IOrderService.cs",
+              "RelativeToolTip": "OrdersService\\Services\\Abstractions\\IOrderService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:56:49.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "OrdersDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Data\\OrdersDbContext.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Data\\OrdersDbContext.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Data\\OrdersDbContext.cs",
+              "RelativeToolTip": "OrdersService\\Data\\OrdersDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:56:24.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OutboxEvent.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\OutboxEvent.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Models\\OutboxEvent.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\OutboxEvent.cs",
+              "RelativeToolTip": "OrdersService\\Models\\OutboxEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:56:05.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderResponse.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\Dtos\\OrderResponse.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Models\\Dtos\\OrderResponse.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\Dtos\\OrderResponse.cs",
+              "RelativeToolTip": "OrdersService\\Models\\Dtos\\OrderResponse.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:43:57.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateOrderRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\Dtos\\CreateOrderRequest.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Models\\Dtos\\CreateOrderRequest.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\Dtos\\CreateOrderRequest.cs",
+              "RelativeToolTip": "OrdersService\\Models\\Dtos\\CreateOrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:43:36.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "OrdersService\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\Models\\Order.cs",
+              "RelativeToolTip": "OrdersService\\Models\\Order.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA7wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:42:16.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "OrdersService.csproj",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\OrdersService.csproj",
+              "RelativeDocumentMoniker": "OrdersService\\OrdersService.csproj",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService\\OrdersService.csproj",
+              "RelativeToolTip": "OrdersService\\OrdersService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-21T19:02:31.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "OrdersService.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\OrdersService.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "OrdersService.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T19:05:50.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\SharedLibrary\\Class1.cs",
+              "RelativeDocumentMoniker": "SharedLibrary\\Class1.cs",
+              "ToolTip": "C:\\Users\\sasha\\\u0412\u0428\u042D\\2 \u043A\u0443\u0440\u0441\\KPO\\KPO_DZ4\\SharedLibrary\\Class1.cs",
+              "RelativeToolTip": "SharedLibrary\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T19:05:16.205Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 209,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 147,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
