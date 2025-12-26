@@ -5,6 +5,7 @@
 *.userosscache
 *.sln.docstates
 *.cache
+*.vsidx
 
 # bin/obj
 bin/
@@ -12,3 +13,6 @@ obj/
 
 # Docker
 .DS_Store
+
+# Tests (удалена)
+OrdersService.Tests/
