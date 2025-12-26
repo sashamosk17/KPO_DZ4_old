@@ -1,0 +1,71 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrdersService", "OrdersService\OrdersService.csproj", "{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentsService", "PaymentsService\PaymentsService.csproj", "{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{84D65334-8592-4824-83A0-559B72902ADE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharedLibrary", "SharedLibrary\SharedLibrary.csproj", "{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrdersService.Tests", "OrdersService.Tests\OrdersService.Tests.csproj", "{2688757B-7430-4096-96AA-0A1438BD7614}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "frontend", "frontend", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+	ProjectSection(SolutionItems) = preProject
+		.dockerignore = .dockerignore
+		index.html = index.html
+		package.json = package.json
+		vite.config.js = vite.config.js
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D9A88675-2BF8-4644-8B38-48ED26CCF35D}"
+	ProjectSection(SolutionItems) = preProject
+		App.jsx = App.jsx
+		main.jsx = main.jsx
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{627FBC78-60DF-4802-9BC4-9EC300AD4C7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D4D6B3D-0FD9-4E0C-A923-DE2D0FC7986D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84D65334-8592-4824-83A0-559B72902ADE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84D65334-8592-4824-83A0-559B72902ADE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84D65334-8592-4824-83A0-559B72902ADE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84D65334-8592-4824-83A0-559B72902ADE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBBB6F36-60D2-4D20-8328-5ECCBD0AF427}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2688757B-7430-4096-96AA-0A1438BD7614}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2688757B-7430-4096-96AA-0A1438BD7614}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2688757B-7430-4096-96AA-0A1438BD7614}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2688757B-7430-4096-96AA-0A1438BD7614}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D9A88675-2BF8-4644-8B38-48ED26CCF35D} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C9B7BA7-E4AA-40EE-A7F9-BD51F03340C4}
+	EndGlobalSection
+EndGlobal
